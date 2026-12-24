@@ -1,6 +1,27 @@
 # Poodyfy
 
+## [جرّب Poodyfy مباشرة في المتصفح](https://poodynady215.github.io/Poodyfy/)
+
 مشغّل موسيقى بواجهة إنجليزي وبحث بالعربي والإنجليزي والفرانكو. المشروع كله HTML وCSS وJavaScript عادي. افتح `index.html` في متصفح حديث من غير تثبيت أو سيرفر أو خطوة بناء.
+
+## معاينة الواجهة
+
+اضغط على أي صورة عشان تفتحها بحجمها الكامل.
+
+<table>
+  <tr>
+    <th align="center">الكمبيوتر</th>
+    <th align="center">الموبايل</th>
+  </tr>
+  <tr>
+    <td width="74%" align="center" valign="middle">
+      <a href="docs/screenshots/desktop.jpg"><img src="docs/screenshots/desktop.jpg" width="680" alt="واجهة اكتشاف الموسيقى على الكمبيوتر، مع القائمة الجانبية والأغاني والفنانين وشريط التشغيل"></a>
+    </td>
+    <td width="26%" align="center" valign="middle">
+      <a href="docs/screenshots/mobile.jpg"><img src="docs/screenshots/mobile.jpg" width="240" alt="واجهة اكتشاف الموسيقى على الموبايل، مع شريط البحث وصفوف الأغاني والفنانين والمشغّل المصغّر"></a>
+    </td>
+  </tr>
+</table>
 
 ## التشغيل
 
